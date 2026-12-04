@@ -3614,4 +3614,6 @@ render(false);
 <script>document.getElementById("loadNote")?.remove()</script>
 <script>/* web: fetch this episode's sound in the background so Play starts at once */
 {const pre=()=>setTimeout(()=>{try{audio.fetchBytes(audio.b64).catch(()=>{})}catch(e){}},1200);const _a=applyEpisode;applyEpisode=function(n){_a(n);pre()};if(document.readyState==='complete')pre();else addEventListener('load',pre)}</script>
+<footer class="poc-credit">Cherry &amp; Pudding's Adventures by Alice Callender · Developed by Barbara Láng-Szabó · English teacher &amp; digital learning content developer</footer>
+<style>.poc-credit{display:block;clear:both;position:relative;z-index:5;box-sizing:border-box;width:fit-content;max-width:min(960px,94vw);margin:28px auto 18px;padding:10px 18px;text-align:center;font:600 15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#24403c;background:rgba(255,255,255,.92);border:1px solid rgba(36,64,60,.12);border-radius:14px;letter-spacing:0;text-transform:none}</style>
 </body></html>
